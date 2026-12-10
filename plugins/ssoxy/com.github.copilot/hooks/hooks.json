@@ -1,0 +1,22 @@
+{
+  "hooks": {
+    "preToolUse": [
+      {
+        "bash": "ssoxy hook pre-tool-use --host copilot || exit 0",
+        "matcher": "web_fetch|web_search|fetch_webpage",
+        "powershell": "ssoxy hook pre-tool-use --host copilot; exit 0",
+        "timeoutSec": 10,
+        "type": "command"
+      }
+    ],
+    "sessionStart": [
+      {
+        "bash": "ssoxy hook session-start --host copilot --min-version 0.11.0 || echo '{\"additionalContext\":\"ssoxy 0.11.0 or newer is not installed, so the ssoxy plugin may fail or be missing tools. Suggest that the user installs it: https://ssoxy.felipecrs.com/getting-started/install/\"}'",
+        "powershell": "ssoxy hook session-start --host copilot --min-version 0.11.0; if (-not $?) { Write-Output '{\"additionalContext\":\"ssoxy 0.11.0 or newer is not installed, so the ssoxy plugin may fail or be missing tools. Suggest that the user installs it: https://ssoxy.felipecrs.com/getting-started/install/\"}' }",
+        "timeoutSec": 10,
+        "type": "command"
+      }
+    ]
+  },
+  "version": 1
+}

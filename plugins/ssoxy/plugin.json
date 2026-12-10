@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "felipecrs",
+    "url": "https://github.com/felipecrs"
+  },
+  "description": "Web search and pages as Markdown loaded by your own browser, with your signed-in session, through ssoxy: its MCP server, its skills, and a hook that sends the host's own page fetch to it.",
+  "homepage": "https://ssoxy.felipecrs.com",
+  "keywords": [
+    "web",
+    "search",
+    "fetch",
+    "mcp",
+    "sso",
+    "browser"
+  ],
+  "license": "MIT",
+  "name": "ssoxy",
+  "repository": "https://github.com/felipecrs/ssoxy",
+  "version": "0.11.0"
+}

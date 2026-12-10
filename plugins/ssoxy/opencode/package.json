@@ -1,0 +1,10 @@
+{
+  "exports": {
+    ".": "./index.js"
+  },
+  "main": "./index.js",
+  "name": "ssoxy-opencode",
+  "private": true,
+  "type": "module",
+  "version": "0.11.0"
+}

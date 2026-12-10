@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "description": "Plugins for coding agents, installed from Git."
+  },
+  "name": "agent-plugins",
+  "owner": {
+    "name": "felipecrs",
+    "url": "https://github.com/felipecrs"
+  },
+  "plugins": [
+    {
+      "description": "Web search and pages as Markdown loaded by your own browser, with your signed-in session, through ssoxy: its MCP server, its skills, and a hook that sends the host's own page fetch to it.",
+      "homepage": "https://ssoxy.felipecrs.com",
+      "license": "MIT",
+      "name": "ssoxy",
+      "source": "./plugins/ssoxy",
+      "version": "0.11.0"
+    }
+  ]
+}

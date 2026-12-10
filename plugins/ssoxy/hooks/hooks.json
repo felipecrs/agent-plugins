@@ -1,0 +1,31 @@
+{
+  "description": "Sends the host's own page fetch to ssoxy for the sites you allowed, and checks ssoxy is installed.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "command": "ssoxy hook pre-tool-use --host claude-code; exit 0",
+            "onFailure": "continue",
+            "timeout": 10,
+            "type": "command"
+          }
+        ],
+        "matcher": "WebFetch|WebSearch"
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "command": "ssoxy hook session-start --host claude-code --min-version 0.11.0",
+            "onFailure": "continue",
+            "timeout": 10,
+            "type": "command"
+          }
+        ],
+        "matcher": "startup"
+      }
+    ]
+  }
+}
