@@ -5,6 +5,15 @@
     "url": "https://github.com/felipecrs"
   },
   "description": "Web search and pages as Markdown loaded by your own browser, with your signed-in session, through ssoxy: its MCP server, its skills, and a hook that sends the host's own page fetch to it.",
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "ssoxy": {
+          "timeout": 900
+        }
+      }
+    }
+  },
   "homepage": "https://ssoxy.felipecrs.com",
   "keywords": [
     "web",
@@ -17,5 +26,5 @@
   "license": "MIT",
   "name": "ssoxy",
   "repository": "https://github.com/felipecrs/ssoxy",
-  "version": "0.12.2"
+  "version": "0.12.3"
 }
