@@ -45,7 +45,7 @@ change the site.
 - REST APIs: [gmail-calendar-tasks](references/apis/gmail-calendar-tasks.md): Gmail, Calendar and Tasks, with
   Google's own routes first and `--sapisid-origin` for Calendar on a browser session;
   [google-home](references/apis/google-home.md): Google Home's devices as unofficial, read-only MCP
-  tools of `ssoxy web mcp` (an API tool), for when Google's Home MCP server is not an option;
+  tools of `ssoxy mcp` (an API tool), for when Google's Home MCP server is not an option;
   [youtrack](references/apis/youtrack.md): a browser session gave a guest in the one
   report so far, and the page says what to use.
 
@@ -75,8 +75,10 @@ ssoxy replaces these in `--env` values (and `{url}` and `{ca}` in the command's 
 
 ## 4. Allow the site
 
-ssoxy reads the session only for a host in the user's `allow` list. Tell the user which host you
-will add, and why: it lets that site use their browser session through ssoxy. After their yes:
+ssoxy reads the session only for a host in the user's `allow` list. With ssoxy's own MCP server
+connected, call its `request_access` tool, with every site you need: it asks the user once and
+writes the list, and `status` says what else is missing. Otherwise tell the user which host you will add, and why: it lets that site
+use their browser session through ssoxy. After their yes:
 
 ```sh
 ssoxy allow add app.example.org
@@ -95,7 +97,7 @@ and paste it into the file it names:
 ssoxy mcp config https://app.example.org/mcp --host claude-code
 ```
 
-`--host` is `claude-code`, `vscode`, `cursor` or `claude-desktop`. Add `--name` for another entry
+`--host` is `claude-code`, `vscode`, `cursor`, `claude-desktop` or `hermes`. Add `--name` for another entry
 name, and `--absolute` for a host that starts programs without the user's `PATH` (a macOS desktop
 app). For a local MCP server, copy the recipe's JSON entry. For a CLI, run the recipe's
 `ssoxy shim add` line, then add the shim directory it prints to the `PATH`, ahead of the real tool.

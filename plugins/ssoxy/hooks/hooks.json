@@ -18,7 +18,7 @@
       {
         "hooks": [
           {
-            "command": "ssoxy hook session-start --host claude-code --min-version 0.11.0",
+            "command": "ssoxy hook session-start --host claude-code --min-version 0.18.0",
             "onFailure": "continue",
             "timeout": 10,
             "type": "command"

@@ -2,7 +2,6 @@
   "mcpServers": {
     "ssoxy": {
       "args": [
-        "web",
         "mcp"
       ],
       "command": "ssoxy"
